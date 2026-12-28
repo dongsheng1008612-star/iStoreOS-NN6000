@@ -89,6 +89,10 @@ msgstr "另一個防火牆重新載入作業正在執行中"
 msgid "Are you sure you want to log out?"
 msgstr "您確定要登出嗎？"
 
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
+msgid "Auto"
+msgstr "自動"
+
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:684
 msgid "Auto Configure Firewall"
 msgstr "自動設定防火牆"
@@ -221,9 +225,9 @@ msgstr "啟用 Web 介面"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
 msgid ""
-"Enable or disable the Tailscale service. When disabled, the service "
-"will be stopped and the process will be killed."
-msgstr "啟用或停用 Tailscale 服務。停用後，該服務將停止，處理程序將被終止。"
+"Enable or disable the Tailscale service. Turning it off here stops the "
+"daemon and disables autostart; turning it back on starts it again."
+msgstr "啟用或停用 Tailscale 服務。關閉後會停止守護程式並取消開機自動啟動；重新開啟即恢復執行。"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
 msgid ""
@@ -353,10 +357,10 @@ msgstr "伺服器回應無效。"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:686
 msgid ""
-"It creates the tailscale interface, adds it to a firewall zone, and "
-"sets up forwarding between LAN and Tailscale, plus Tailscale to WAN."
+"It binds the tailscale0 device to a firewall zone and sets up "
+"forwarding between LAN and Tailscale, plus Tailscale to WAN."
 msgstr ""
-"它會建立 tailscale 介面、加入防火牆區域，並設定 LAN 與 Tailscale 之間的轉送，以及 Tailscale 到 "
+"它將 tailscale0 裝置繫結到防火牆區域，並設定 LAN 與 Tailscale 之間、以及 Tailscale 到 "
 "WAN 的轉送。"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:278
@@ -730,3 +734,12 @@ msgstr "前"
 #~ "It creates the tailscale interface, adds it to a firewall zone, and "
 #~ "sets up forwarding between LAN, Tailscale and WAN."
 #~ msgstr "它會建立 tailscale 介面、加入防火牆區域，並設定 LAN、Tailscale 與 WAN 之間的轉送。"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:895
+msgid "Click Refresh to load logs."
+msgstr "點選「重新整理」載入日誌。"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:722
+msgid "Configuration committed, reloading firewall. This can take a moment."
+msgstr "設定已提交，正在重新載入防火牆。這可能需要一點時間。"
+

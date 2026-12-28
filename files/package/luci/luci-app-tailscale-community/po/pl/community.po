@@ -242,8 +242,8 @@ msgstr "Włącz interfejs webowy"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
 msgid ""
-"Enable or disable the Tailscale service. When disabled, the service "
-"will be stopped and the process will be killed."
+"Enable or disable the Tailscale service. Turning it off here stops the "
+"daemon and disables autostart; turning it back on starts it again."
 msgstr ""
 "Włącz lub wyłącz usługę Tailscale. Po wyłączeniu usługa zostanie "
 "zatrzymana, a proces zostanie zakończony."
@@ -389,12 +389,11 @@ msgstr "Nieprawidłowa odpowiedź z serwera."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:686
 msgid ""
-"It creates the tailscale interface, adds it to a firewall zone, and "
-"sets up forwarding between LAN and Tailscale, plus Tailscale to WAN."
+"It binds the tailscale0 device to a firewall zone and sets up "
+"forwarding between LAN and Tailscale, plus Tailscale to WAN."
 msgstr ""
-"Tworzy interfejs tailscale, dodaje go do strefy zapory i konfiguruje "
-"przekazywanie między sieciami LAN i Tailscale oraz z Tailscale do "
-"sieci WAN."
+"Wiąże urządzenie tailscale0 ze strefą zapory i konfiguruje przekazywanie "
+"między sieciami LAN i Tailscale oraz z Tailscale do sieci WAN."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:278
 msgid "Just now"
@@ -777,3 +776,14 @@ msgstr "temu"
 #~ msgstr ""
 #~ "Tworzy interfejs tailscale, dodaje go do strefy zapory i konfiguruje "
 #~ "przekazywanie między sieciami LAN, Tailscale i WAN."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:895
+msgid "Click Refresh to load logs."
+msgstr "Kliknij „Odśwież”, aby wczytać dziennik."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:722
+msgid "Configuration committed, reloading firewall. This can take a moment."
+msgstr ""
+"Konfiguracja zatwierdzona, ponowne ładowanie zapory. Może to chwilę "
+"potrwać."
+
